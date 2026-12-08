@@ -1,0 +1,1373 @@
+{
+ "schema": "gi.asset-keys",
+ "schemaVersion": 1,
+ "$comment": "Ledger of stable game asset keys and their reference-source identity. Keys are never reused or renamed; retire with removed:true (+replacedBy). source is pinned by class:id, not by name. Visuals live in idle-v1 assets/catalog/game-assets.json.",
+ "keys": [
+  {
+   "assetKey": "boss.archdemon",
+   "kind": "boss",
+   "m0Id": "archdemon",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.archdemon",
+    "idle-v1@0b94c12 tests/sprites.test.mjs hunts.demons"
+   ],
+   "sourceName": "archdemon",
+   "source": null,
+   "decision": "2026-12-08: conjunto A (bosses e vocações do M0)"
+  },
+  {
+   "assetKey": "boss.cyclops_chief",
+   "kind": "boss",
+   "m0Id": "cyclops_chief",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.cyclops_chief",
+    "idle-v1@0b94c12 tests/sprites.test.mjs hunts.cyclops"
+   ],
+   "sourceName": "cyclops chief",
+   "source": null,
+   "decision": "2026-12-08: conjunto A (bosses e vocações do M0)"
+  },
+  {
+   "assetKey": "boss.dragons",
+   "kind": "boss",
+   "m0Id": null,
+   "m0Origin": [
+    "hunt 'dragons' do M0 sem boss próprio"
+   ],
+   "sourceName": null,
+   "source": null,
+   "removed": true,
+   "replacedBy": "boss.elder_wyrm",
+   "note": "Marcador substituído pelo Elder Wyrm (decisão de 2026-12-08, conjunto A).",
+   "decision": "2026-12-08: conjunto A (bosses e vocações do M0)"
+  },
+  {
+   "assetKey": "boss.elder_wyrm",
+   "kind": "boss",
+   "m0Id": null,
+   "m0Origin": [
+    "decisão de 2026-12-08 (conjunto A): boss da hunt 'dragons' do M0, sprite DawnLike Reptile (3,1)"
+   ],
+   "sourceName": "elder wyrm",
+   "source": null,
+   "decision": "2026-12-08: conjunto A (bosses e vocações do M0)"
+  },
+  {
+   "assetKey": "boss.rat_king",
+   "kind": "boss",
+   "m0Id": "rat_king",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.rat_king",
+    "idle-v1@0b94c12 tests/sprites.test.mjs hunts.rats"
+   ],
+   "sourceName": "rat king",
+   "source": null,
+   "decision": "2026-12-08: conjunto A (bosses e vocações do M0)"
+  },
+  {
+   "assetKey": "boss.spider_queen",
+   "kind": "boss",
+   "m0Id": "spider_queen",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.spider_queen",
+    "idle-v1@0b94c12 tests/sprites.test.mjs hunts.spiders"
+   ],
+   "sourceName": "spider queen",
+   "source": null,
+   "decision": "2026-12-08: conjunto A (bosses e vocações do M0)"
+  },
+  {
+   "assetKey": "boss.worm_mother",
+   "kind": "boss",
+   "m0Id": "worm_mother",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.worm_mother",
+    "idle-v1@0b94c12 tests/sprites.test.mjs hunts.worms"
+   ],
+   "sourceName": "worm mother",
+   "source": null,
+   "decision": "2026-12-08: conjunto A (bosses e vocações do M0)"
+  },
+  {
+   "assetKey": "creature.carrion_worm",
+   "kind": "creature",
+   "m0Id": "carrion_worm",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.carrion_worm",
+    "idle-v1@0b94c12 tests/sprites.test.mjs hunts.worms"
+   ],
+   "sourceName": "carrion worm",
+   "source": "creature:251",
+   "evidence": "nome exato e único entre registros creature/boss da fonte"
+  },
+  {
+   "assetKey": "creature.cave_rat",
+   "kind": "creature",
+   "m0Id": "cave_rat",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.cave_rat",
+    "idle-v1@0b94c12 tests/sprites.test.mjs hunts.rats"
+   ],
+   "sourceName": "cave rat",
+   "source": "creature:56",
+   "evidence": "nome exato e único entre registros creature/boss da fonte"
+  },
+  {
+   "assetKey": "creature.cyclops",
+   "kind": "creature",
+   "m0Id": "cyclops",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.cyclops",
+    "idle-v1@0b94c12 tests/sprites.test.mjs hunts.cyclops"
+   ],
+   "sourceName": "cyclops",
+   "source": "creature:22",
+   "evidence": "nome exato e único entre registros creature/boss da fonte"
+  },
+  {
+   "assetKey": "creature.cyclops_drone",
+   "kind": "creature",
+   "m0Id": null,
+   "m0Origin": [
+    "lista de criaturas do pedido de 2026-12-08 (não está no M0)"
+   ],
+   "sourceName": "cyclops drone",
+   "source": "creature:391",
+   "evidence": "nome exato e único entre registros creature/boss da fonte",
+   "decision": "2026-12-08: conjunto A (bosses e vocações do M0)"
+  },
+  {
+   "assetKey": "creature.demon",
+   "kind": "creature",
+   "m0Id": "demon",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.demon",
+    "idle-v1@0b94c12 tests/sprites.test.mjs hunts.demons"
+   ],
+   "sourceName": "demon",
+   "source": "creature:35",
+   "evidence": "nome exato e único entre registros creature/boss da fonte"
+  },
+  {
+   "assetKey": "creature.dragon",
+   "kind": "creature",
+   "m0Id": "dragon",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.dragon",
+    "idle-v1@0b94c12 tests/sprites.test.mjs hunts.dragons"
+   ],
+   "sourceName": "dragon",
+   "source": "creature:34",
+   "evidence": "nome exato e único entre registros creature/boss da fonte"
+  },
+  {
+   "assetKey": "creature.dragon_hatchling",
+   "kind": "creature",
+   "m0Id": "dragon_hatchling",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.dragon_hatchling",
+    "idle-v1@0b94c12 tests/sprites.test.mjs hunts.dragons"
+   ],
+   "sourceName": "dragon hatchling",
+   "source": "creature:385",
+   "evidence": "nome exato e único entre registros creature/boss da fonte"
+  },
+  {
+   "assetKey": "creature.dragon_lord",
+   "kind": "creature",
+   "m0Id": "dragon_lord",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.dragon_lord",
+    "idle-v1@0b94c12 tests/sprites.test.mjs hunts.dragons"
+   ],
+   "sourceName": "dragon lord",
+   "source": "creature:39",
+   "evidence": "nome exato e único entre registros creature/boss da fonte"
+  },
+  {
+   "assetKey": "creature.fire_imp",
+   "kind": "creature",
+   "m0Id": "fire_imp",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.fire_imp",
+    "idle-v1@0b94c12 tests/sprites.test.mjs hunts.demons"
+   ],
+   "sourceName": "fire imp",
+   "source": null
+  },
+  {
+   "assetKey": "creature.giant_spider",
+   "kind": "creature",
+   "m0Id": "giant_spider",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.giant_spider",
+    "idle-v1@0b94c12 tests/sprites.test.mjs hunts.spiders"
+   ],
+   "sourceName": "giant spider",
+   "source": "creature:38",
+   "evidence": "nome exato e único entre registros creature/boss da fonte"
+  },
+  {
+   "assetKey": "creature.poison_spider",
+   "kind": "creature",
+   "m0Id": "poison_spider",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.poison_spider",
+    "idle-v1@0b94c12 tests/sprites.test.mjs hunts.spiders"
+   ],
+   "sourceName": "poison spider",
+   "source": "creature:36",
+   "evidence": "nome exato e único entre registros creature/boss da fonte"
+  },
+  {
+   "assetKey": "creature.rat",
+   "kind": "creature",
+   "m0Id": "rat",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.rat",
+    "idle-v1@0b94c12 tests/sprites.test.mjs hunts.rats"
+   ],
+   "sourceName": "rat",
+   "source": "creature:21",
+   "evidence": "nome exato e único entre registros creature/boss da fonte"
+  },
+  {
+   "assetKey": "creature.rotworm",
+   "kind": "creature",
+   "m0Id": null,
+   "m0Origin": [
+    "lista de criaturas do pedido de 2026-12-08 (não está no M0)"
+   ],
+   "sourceName": "rotworm",
+   "source": "creature:26",
+   "evidence": "nome exato e único entre registros creature/boss da fonte",
+   "decision": "2026-12-08: conjunto A (bosses e vocações do M0)"
+  },
+  {
+   "assetKey": "item.axe",
+   "kind": "item",
+   "m0Id": "axe",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.axe"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "axe",
+   "source": "object:3274",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.battle_axe",
+   "kind": "item",
+   "m0Id": "battle_axe",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.battle_axe"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "battle axe",
+   "source": "object:3266",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.blue_robe",
+   "kind": "item",
+   "m0Id": "blue_robe",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.blue_robe"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "blue robe",
+   "source": "object:3567",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.bone_amulet",
+   "kind": "item",
+   "m0Id": "bone_amulet",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.bone_amulet"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "bone amulet",
+   "source": null
+  },
+  {
+   "assetKey": "item.bow",
+   "kind": "item",
+   "m0Id": "bow",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.bow"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "bow",
+   "source": "object:3350",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.brass_shield",
+   "kind": "item",
+   "m0Id": "brass_shield",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.brass_shield"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "brass shield",
+   "source": "object:3411",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.chain_armor",
+   "kind": "item",
+   "m0Id": "chain_armor",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.chain_armor"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "chain armor",
+   "source": "object:3358",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.chain_legs",
+   "kind": "item",
+   "m0Id": "chain_legs",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.chain_legs"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "chain legs",
+   "source": "object:3558",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.cheese",
+   "kind": "item",
+   "m0Id": "cheese",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.cheese"
+   ],
+   "m0Category": "loot",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "cheese",
+   "source": null
+  },
+  {
+   "assetKey": "item.copper_ring",
+   "kind": "item",
+   "m0Id": "copper_ring",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.copper_ring"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "copper ring",
+   "source": null
+  },
+  {
+   "assetKey": "item.crested_helmet",
+   "kind": "item",
+   "m0Id": "crested_helmet",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.crested_helmet"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "crested helmet",
+   "source": null
+  },
+  {
+   "assetKey": "item.crossbow",
+   "kind": "item",
+   "m0Id": "crossbow",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.crossbow"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "crossbow",
+   "source": "object:3349",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.crystal_plate",
+   "kind": "item",
+   "m0Id": "crystal_plate",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.crystal_plate"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "crystal plate",
+   "source": null
+  },
+  {
+   "assetKey": "item.crystal_shield",
+   "kind": "item",
+   "m0Id": "crystal_shield",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.crystal_shield"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "crystal shield",
+   "source": null
+  },
+  {
+   "assetKey": "item.dagger",
+   "kind": "item",
+   "m0Id": "dagger",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.dagger"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "dagger",
+   "source": "object:3267",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.dark_blade",
+   "kind": "item",
+   "m0Id": "dark_blade",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.dark_blade"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "dark blade",
+   "source": null
+  },
+  {
+   "assetKey": "item.demon_horn",
+   "kind": "item",
+   "m0Id": "demon_horn",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.demon_horn"
+   ],
+   "m0Category": "loot",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "demon horn",
+   "source": "object:5954",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.dragon_scale",
+   "kind": "item",
+   "m0Id": "dragon_scale",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.dragon_scale"
+   ],
+   "m0Category": "loot",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "dragon scale",
+   "source": null
+  },
+  {
+   "assetKey": "item.elven_bow",
+   "kind": "item",
+   "m0Id": "elven_bow",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.elven_bow"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "elven bow",
+   "source": null
+  },
+  {
+   "assetKey": "item.emerald_ring",
+   "kind": "item",
+   "m0Id": "emerald_ring",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.emerald_ring"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "emerald ring",
+   "source": null
+  },
+  {
+   "assetKey": "item.flame_amulet",
+   "kind": "item",
+   "m0Id": "flame_amulet",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.flame_amulet"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "flame amulet",
+   "source": null
+  },
+  {
+   "assetKey": "item.gem_ring",
+   "kind": "item",
+   "m0Id": "gem_ring",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.gem_ring"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "gem ring",
+   "source": null
+  },
+  {
+   "assetKey": "item.giant_sword",
+   "kind": "item",
+   "m0Id": "giant_sword",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.giant_sword"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "giant sword",
+   "source": "object:3281",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.gold_coin",
+   "kind": "item",
+   "m0Id": "gold_coin",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.gold_coin"
+   ],
+   "m0Category": "loot",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "gold coin",
+   "source": "object:3031",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.great_health_potion",
+   "kind": "item",
+   "m0Id": "great_health_potion",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.great_health_potion"
+   ],
+   "m0Category": "potion",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "great health potion",
+   "source": "object:239",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.great_mana_potion",
+   "kind": "item",
+   "m0Id": "great_mana_potion",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.great_mana_potion"
+   ],
+   "m0Category": "potion",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "great mana potion",
+   "source": "object:238",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.ham",
+   "kind": "item",
+   "m0Id": "ham",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.ham"
+   ],
+   "m0Category": "loot",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "ham",
+   "source": null
+  },
+  {
+   "assetKey": "item.health_potion",
+   "kind": "item",
+   "m0Id": "health_potion",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.health_potion"
+   ],
+   "m0Category": "potion",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "health potion",
+   "source": "object:266",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.iron_helmet",
+   "kind": "item",
+   "m0Id": "iron_helmet",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.iron_helmet"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "iron helmet",
+   "source": "object:3353",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.knight_armor",
+   "kind": "item",
+   "m0Id": "knight_armor",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.knight_armor"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "knight armor",
+   "source": "object:3370",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.knight_helmet",
+   "kind": "item",
+   "m0Id": "knight_helmet",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.knight_helmet"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "knight helmet",
+   "source": null
+  },
+  {
+   "assetKey": "item.leaf_shield",
+   "kind": "item",
+   "m0Id": "leaf_shield",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.leaf_shield"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "leaf shield",
+   "source": null
+  },
+  {
+   "assetKey": "item.leather_armor",
+   "kind": "item",
+   "m0Id": "leather_armor",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.leather_armor"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "leather armor",
+   "source": "object:3361",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.leather_boots",
+   "kind": "item",
+   "m0Id": "leather_boots",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.leather_boots"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "leather boots",
+   "source": "object:3552",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.leather_cap",
+   "kind": "item",
+   "m0Id": "leather_cap",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.leather_cap"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "leather cap",
+   "source": null
+  },
+  {
+   "assetKey": "item.leather_legs",
+   "kind": "item",
+   "m0Id": "leather_legs",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.leather_legs"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "leather legs",
+   "source": "object:3559",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.longsword",
+   "kind": "item",
+   "m0Id": "longsword",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.longsword"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "longsword",
+   "source": "object:3285",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.mace",
+   "kind": "item",
+   "m0Id": "mace",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.mace"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "mace",
+   "source": "object:3286",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.mage_legs",
+   "kind": "item",
+   "m0Id": "mage_legs",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.mage_legs"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "mage legs",
+   "source": null
+  },
+  {
+   "assetKey": "item.mana_potion",
+   "kind": "item",
+   "m0Id": "mana_potion",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.mana_potion"
+   ],
+   "m0Category": "potion",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "mana potion",
+   "source": "object:268",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.meat",
+   "kind": "item",
+   "m0Id": "meat",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.meat"
+   ],
+   "m0Category": "loot",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "meat",
+   "source": "object:3577",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.moon_ring",
+   "kind": "item",
+   "m0Id": "moon_ring",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.moon_ring"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "moon ring",
+   "source": null
+  },
+  {
+   "assetKey": "item.morning_star",
+   "kind": "item",
+   "m0Id": "morning_star",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.morning_star"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "morning star",
+   "source": "object:3282",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.plate_armor",
+   "kind": "item",
+   "m0Id": "plate_armor",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.plate_armor"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "plate armor",
+   "source": "object:3357",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.plate_legs",
+   "kind": "item",
+   "m0Id": "plate_legs",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.plate_legs"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "plate legs",
+   "source": "object:3557",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.platinum_coin",
+   "kind": "item",
+   "m0Id": "platinum_coin",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.platinum_coin"
+   ],
+   "m0Category": "loot",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "platinum coin",
+   "source": "object:3035",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.red_robe",
+   "kind": "item",
+   "m0Id": "red_robe",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.red_robe"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "red robe",
+   "source": "object:3566",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.rod_frost",
+   "kind": "item",
+   "m0Id": "rod_frost",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.rod_frost"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "rod frost",
+   "source": null
+  },
+  {
+   "assetKey": "item.rod_moss",
+   "kind": "item",
+   "m0Id": "rod_moss",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.rod_moss"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "rod moss",
+   "source": null
+  },
+  {
+   "assetKey": "item.rod_thorn",
+   "kind": "item",
+   "m0Id": "rod_thorn",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.rod_thorn"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "rod thorn",
+   "source": null
+  },
+  {
+   "assetKey": "item.round_shield",
+   "kind": "item",
+   "m0Id": "round_shield",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.round_shield"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "round shield",
+   "source": null
+  },
+  {
+   "assetKey": "item.royal_trident",
+   "kind": "item",
+   "m0Id": "royal_trident",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.royal_trident"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "royal trident",
+   "source": null
+  },
+  {
+   "assetKey": "item.short_sword",
+   "kind": "item",
+   "m0Id": "short_sword",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.short_sword"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "short sword",
+   "source": "object:3294",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.sky_amulet",
+   "kind": "item",
+   "m0Id": "sky_amulet",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.sky_amulet"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "sky amulet",
+   "source": null
+  },
+  {
+   "assetKey": "item.small_diamond",
+   "kind": "item",
+   "m0Id": "small_diamond",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.small_diamond"
+   ],
+   "m0Category": "loot",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "small diamond",
+   "source": "object:3028",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.small_emerald",
+   "kind": "item",
+   "m0Id": "small_emerald",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.small_emerald"
+   ],
+   "m0Category": "loot",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "small emerald",
+   "source": "object:3032",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.small_ruby",
+   "kind": "item",
+   "m0Id": "small_ruby",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.small_ruby"
+   ],
+   "m0Category": "loot",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "small ruby",
+   "source": "object:3030",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.spear",
+   "kind": "item",
+   "m0Id": "spear",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.spear"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "spear",
+   "source": "object:3277",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.spider_silk",
+   "kind": "item",
+   "m0Id": "spider_silk",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.spider_silk"
+   ],
+   "m0Category": "loot",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "spider silk",
+   "source": "object:5879",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.steel_boots",
+   "kind": "item",
+   "m0Id": "steel_boots",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.steel_boots"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "steel boots",
+   "source": "object:3554",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.steel_helmet",
+   "kind": "item",
+   "m0Id": "steel_helmet",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.steel_helmet"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "steel helmet",
+   "source": "object:3351",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.steel_shield",
+   "kind": "item",
+   "m0Id": "steel_shield",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.steel_shield"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "steel shield",
+   "source": "object:3409",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.strong_health_potion",
+   "kind": "item",
+   "m0Id": "strong_health_potion",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.strong_health_potion"
+   ],
+   "m0Category": "potion",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "strong health potion",
+   "source": "object:236",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.strong_mana_potion",
+   "kind": "item",
+   "m0Id": "strong_mana_potion",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.strong_mana_potion"
+   ],
+   "m0Category": "potion",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "strong mana potion",
+   "source": "object:237",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.swift_boots",
+   "kind": "item",
+   "m0Id": "swift_boots",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.swift_boots"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "swift boots",
+   "source": null
+  },
+  {
+   "assetKey": "item.sword",
+   "kind": "item",
+   "m0Id": "sword",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.sword"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "sword",
+   "source": "object:3264",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.target_shield",
+   "kind": "item",
+   "m0Id": "target_shield",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.target_shield"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "target shield",
+   "source": null
+  },
+  {
+   "assetKey": "item.wand_flame",
+   "kind": "item",
+   "m0Id": "wand_flame",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.wand_flame"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "wand flame",
+   "source": null
+  },
+  {
+   "assetKey": "item.wand_inferno",
+   "kind": "item",
+   "m0Id": "wand_inferno",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.wand_inferno"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "wand inferno",
+   "source": null
+  },
+  {
+   "assetKey": "item.wand_spark",
+   "kind": "item",
+   "m0Id": "wand_spark",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.wand_spark"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "wand spark",
+   "source": null
+  },
+  {
+   "assetKey": "item.wizard_hat",
+   "kind": "item",
+   "m0Id": "wizard_hat",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.wizard_hat"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "wizard hat",
+   "source": null
+  },
+  {
+   "assetKey": "item.wooden_shield",
+   "kind": "item",
+   "m0Id": "wooden_shield",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.wooden_shield"
+   ],
+   "m0Category": "equipment",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "wooden shield",
+   "source": "object:3412",
+   "evidence": "nome exato e único entre registros object da fonte"
+  },
+  {
+   "assetKey": "item.worm_bait",
+   "kind": "item",
+   "m0Id": "worm_bait",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.items.worm_bait"
+   ],
+   "m0Category": "loot",
+   "m0CategoryEvidence": "inferida pela ordem em sprite-map.json (o M0 não rotula categorias)",
+   "sourceName": "worm bait",
+   "source": null
+  },
+  {
+   "assetKey": "object.boulder",
+   "kind": "object",
+   "m0Id": null,
+   "m0Origin": [
+    "adicionado para o teste do Map Editor (fora do M0)"
+   ],
+   "sourceName": null,
+   "source": null
+  },
+  {
+   "assetKey": "outfit.druid",
+   "kind": "outfit",
+   "m0Id": "druid",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.outfits.druid"
+   ],
+   "sourceName": null,
+   "source": null,
+   "note": "Outfits da fonte não têm nome; associar vocação a um outfit seria palpite. Associação não exigida.",
+   "decision": "2026-12-08: conjunto A (bosses e vocações do M0)"
+  },
+  {
+   "assetKey": "outfit.knight",
+   "kind": "outfit",
+   "m0Id": "knight",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.outfits.knight"
+   ],
+   "sourceName": null,
+   "source": null,
+   "note": "Outfits da fonte não têm nome; associar vocação a um outfit seria palpite. Associação não exigida.",
+   "decision": "2026-12-08: conjunto A (bosses e vocações do M0)"
+  },
+  {
+   "assetKey": "outfit.paladin",
+   "kind": "outfit",
+   "m0Id": "paladin",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.outfits.paladin"
+   ],
+   "sourceName": null,
+   "source": null,
+   "note": "Outfits da fonte não têm nome; associar vocação a um outfit seria palpite. Associação não exigida.",
+   "decision": "2026-12-08: conjunto A (bosses e vocações do M0)"
+  },
+  {
+   "assetKey": "outfit.sorcerer",
+   "kind": "outfit",
+   "m0Id": "sorcerer",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.outfits.sorcerer"
+   ],
+   "sourceName": null,
+   "source": null,
+   "note": "Outfits da fonte não têm nome; associar vocação a um outfit seria palpite. Associação não exigida.",
+   "decision": "2026-12-08: conjunto A (bosses e vocações do M0)"
+  },
+  {
+   "assetKey": "tile.floor",
+   "kind": "tile",
+   "m0Id": null,
+   "m0Origin": [
+    "adicionado para o teste do Map Editor (fora do M0)"
+   ],
+   "sourceName": null,
+   "source": null
+  },
+  {
+   "assetKey": "ui.icon_bag",
+   "kind": "ui",
+   "m0Id": "icon_bag",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.ui.icon_bag"
+   ],
+   "sourceName": null,
+   "source": null
+  },
+  {
+   "assetKey": "ui.icon_cancel",
+   "kind": "ui",
+   "m0Id": "icon_cancel",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.ui.icon_cancel"
+   ],
+   "sourceName": null,
+   "source": null
+  },
+  {
+   "assetKey": "ui.icon_config",
+   "kind": "ui",
+   "m0Id": "icon_config",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.ui.icon_config"
+   ],
+   "sourceName": null,
+   "source": null
+  },
+  {
+   "assetKey": "ui.icon_death",
+   "kind": "ui",
+   "m0Id": "icon_death",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.ui.icon_death"
+   ],
+   "sourceName": null,
+   "source": null
+  },
+  {
+   "assetKey": "ui.icon_hp",
+   "kind": "ui",
+   "m0Id": "icon_hp",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.ui.icon_hp"
+   ],
+   "sourceName": null,
+   "source": null
+  },
+  {
+   "assetKey": "ui.icon_hunts",
+   "kind": "ui",
+   "m0Id": "icon_hunts",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.ui.icon_hunts"
+   ],
+   "sourceName": null,
+   "source": null
+  },
+  {
+   "assetKey": "ui.icon_levelup",
+   "kind": "ui",
+   "m0Id": "icon_levelup",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.ui.icon_levelup"
+   ],
+   "sourceName": null,
+   "source": null
+  },
+  {
+   "assetKey": "ui.icon_mana",
+   "kind": "ui",
+   "m0Id": "icon_mana",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.ui.icon_mana"
+   ],
+   "sourceName": null,
+   "source": null
+  },
+  {
+   "assetKey": "ui.icon_offline",
+   "kind": "ui",
+   "m0Id": "icon_offline",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.ui.icon_offline"
+   ],
+   "sourceName": null,
+   "source": null
+  },
+  {
+   "assetKey": "ui.icon_ok",
+   "kind": "ui",
+   "m0Id": "icon_ok",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.ui.icon_ok"
+   ],
+   "sourceName": null,
+   "source": null
+  },
+  {
+   "assetKey": "ui.icon_shop",
+   "kind": "ui",
+   "m0Id": "icon_shop",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.ui.icon_shop"
+   ],
+   "sourceName": null,
+   "source": null
+  },
+  {
+   "assetKey": "ui.icon_skills",
+   "kind": "ui",
+   "m0Id": "icon_skills",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.ui.icon_skills"
+   ],
+   "sourceName": null,
+   "source": null
+  },
+  {
+   "assetKey": "ui.icon_stamina",
+   "kind": "ui",
+   "m0Id": "icon_stamina",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.ui.icon_stamina"
+   ],
+   "sourceName": null,
+   "source": null
+  },
+  {
+   "assetKey": "ui.slot_frame",
+   "kind": "ui",
+   "m0Id": "slot_frame",
+   "m0Origin": [
+    "idle-v1@0b94c12 tools/sprite-map.json groups.ui.slot_frame"
+   ],
+   "sourceName": null,
+   "source": null
+  }
+ ]
+}
