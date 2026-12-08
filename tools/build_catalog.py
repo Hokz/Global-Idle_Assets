@@ -707,7 +707,8 @@ def build_v1_scope(keys, index, creatures, game_assets_path, render_check_path=N
                  "sourceName": lookup, "candidates": cands, "source": src, "appearance": None}
         reason = None
         if k.get("removed"):
-            entry.update(identified="n/a", association="removed", reason=f"retired; replacedBy={k.get('replacedBy')}")
+            entry.update(identified="n/a", association="removed", reason=f"retired; replacedBy={k.get('replacedBy')}",
+                         visualStatus="retired", usableInGame=False)
             out.append(entry)
             continue
         if src:

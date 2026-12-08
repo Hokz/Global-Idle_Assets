@@ -12,7 +12,8 @@
     "idle-v1@0b94c12 tests/sprites.test.mjs hunts.demons"
    ],
    "sourceName": "archdemon",
-   "source": null
+   "source": null,
+   "decision": "2026-12-08: conjunto A (bosses e vocações do M0)"
   },
   {
    "assetKey": "boss.cyclops_chief",
@@ -23,7 +24,8 @@
     "idle-v1@0b94c12 tests/sprites.test.mjs hunts.cyclops"
    ],
    "sourceName": "cyclops chief",
-   "source": null
+   "source": null,
+   "decision": "2026-12-08: conjunto A (bosses e vocações do M0)"
   },
   {
    "assetKey": "boss.dragons",
@@ -33,7 +35,22 @@
     "hunt 'dragons' do M0 sem boss próprio"
    ],
    "sourceName": null,
-   "source": null
+   "source": null,
+   "removed": true,
+   "replacedBy": "boss.elder_wyrm",
+   "note": "Marcador substituído pelo Elder Wyrm (decisão de 2026-12-08, conjunto A).",
+   "decision": "2026-12-08: conjunto A (bosses e vocações do M0)"
+  },
+  {
+   "assetKey": "boss.elder_wyrm",
+   "kind": "boss",
+   "m0Id": null,
+   "m0Origin": [
+    "decisão de 2026-12-08 (conjunto A): boss da hunt 'dragons' do M0, sprite DawnLike Reptile (3,1)"
+   ],
+   "sourceName": "elder wyrm",
+   "source": null,
+   "decision": "2026-12-08: conjunto A (bosses e vocações do M0)"
   },
   {
    "assetKey": "boss.rat_king",
@@ -44,7 +61,8 @@
     "idle-v1@0b94c12 tests/sprites.test.mjs hunts.rats"
    ],
    "sourceName": "rat king",
-   "source": null
+   "source": null,
+   "decision": "2026-12-08: conjunto A (bosses e vocações do M0)"
   },
   {
    "assetKey": "boss.spider_queen",
@@ -55,7 +73,8 @@
     "idle-v1@0b94c12 tests/sprites.test.mjs hunts.spiders"
    ],
    "sourceName": "spider queen",
-   "source": null
+   "source": null,
+   "decision": "2026-12-08: conjunto A (bosses e vocações do M0)"
   },
   {
    "assetKey": "boss.worm_mother",
@@ -66,7 +85,8 @@
     "idle-v1@0b94c12 tests/sprites.test.mjs hunts.worms"
    ],
    "sourceName": "worm mother",
-   "source": null
+   "source": null,
+   "decision": "2026-12-08: conjunto A (bosses e vocações do M0)"
   },
   {
    "assetKey": "creature.carrion_worm",
@@ -113,7 +133,8 @@
    ],
    "sourceName": "cyclops drone",
    "source": "creature:391",
-   "evidence": "nome exato e único entre registros creature/boss da fonte"
+   "evidence": "nome exato e único entre registros creature/boss da fonte",
+   "decision": "2026-12-08: conjunto A (bosses e vocações do M0)"
   },
   {
    "assetKey": "creature.demon",
@@ -219,7 +240,8 @@
    ],
    "sourceName": "rotworm",
    "source": "creature:26",
-   "evidence": "nome exato e único entre registros creature/boss da fonte"
+   "evidence": "nome exato e único entre registros creature/boss da fonte",
+   "decision": "2026-12-08: conjunto A (bosses e vocações do M0)"
   },
   {
    "assetKey": "item.axe",
@@ -1158,7 +1180,8 @@
    ],
    "sourceName": null,
    "source": null,
-   "note": "Outfits da fonte não têm nome; associar vocação a um outfit seria palpite. Associação não exigida."
+   "note": "Outfits da fonte não têm nome; associar vocação a um outfit seria palpite. Associação não exigida.",
+   "decision": "2026-12-08: conjunto A (bosses e vocações do M0)"
   },
   {
    "assetKey": "outfit.knight",
@@ -1169,7 +1192,8 @@
    ],
    "sourceName": null,
    "source": null,
-   "note": "Outfits da fonte não têm nome; associar vocação a um outfit seria palpite. Associação não exigida."
+   "note": "Outfits da fonte não têm nome; associar vocação a um outfit seria palpite. Associação não exigida.",
+   "decision": "2026-12-08: conjunto A (bosses e vocações do M0)"
   },
   {
    "assetKey": "outfit.paladin",
@@ -1180,7 +1204,8 @@
    ],
    "sourceName": null,
    "source": null,
-   "note": "Outfits da fonte não têm nome; associar vocação a um outfit seria palpite. Associação não exigida."
+   "note": "Outfits da fonte não têm nome; associar vocação a um outfit seria palpite. Associação não exigida.",
+   "decision": "2026-12-08: conjunto A (bosses e vocações do M0)"
   },
   {
    "assetKey": "outfit.sorcerer",
@@ -1191,7 +1216,8 @@
    ],
    "sourceName": null,
    "source": null,
-   "note": "Outfits da fonte não têm nome; associar vocação a um outfit seria palpite. Associação não exigida."
+   "note": "Outfits da fonte não têm nome; associar vocação a um outfit seria palpite. Associação não exigida.",
+   "decision": "2026-12-08: conjunto A (bosses e vocações do M0)"
   },
   {
    "assetKey": "tile.floor",

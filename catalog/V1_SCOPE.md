@@ -1,6 +1,6 @@
 # Recorte da V1
 
-Gerado por `tools/v1_report.py` a partir de `catalog/v1-scope.json` (catálogo `ecf269bcb23a07dd`, assets/ `54b66d5c47427a63…`). Não edite à mão.
+Gerado por `tools/v1_report.py` a partir de `catalog/v1-scope.json` (catálogo `4b067405a93f6134`, assets/ `54b66d5c47427a63…`). Não edite à mão.
 
 Três respostas separadas por entrada: **identificada** (a fonte tem um registro com esse nome ou o id fixado existe), **associada** (chave fixada a um `classe:id` verificado) e **utilizável no jogo** (visual licenciado/original desenhado pelo teste do navegador no `index.html`).
 
@@ -12,10 +12,10 @@ Origem das listas: `tools/sprite-map.json` (grupos outfits, monsters, items, ui)
 |---|---|---|---|---|---|---|
 | Rat | `creature:21` | `outfit:21` | sim | verificada | sim |  |
 | Cave Rat | `creature:56` | `outfit:56` | sim | verificada | sim |  |
-| Rotworm | `creature:26` | `outfit:26` | sim | verificada | não | Sem visual escolhido. O M0 desenhou 'worm' para esta hunt; usar esse sprite depende da sua decisão. |
+| Rotworm | `creature:26` | `outfit:26` | sim | verificada | sim |  |
 | Carrion Worm | `creature:251` | `outfit:192` | sim | verificada | sim |  |
 | Cyclops | `creature:22` | `outfit:22` | sim | verificada | sim |  |
-| Cyclops Drone | `creature:391` | `outfit:280` | sim | verificada | não | Sem visual escolhido. O M0 desenhou 'cyclops_brute' para esta hunt; usar esse sprite depende da sua decisão. |
+| Cyclops Drone | `creature:391` | `outfit:280` | sim | verificada | sim |  |
 | Dragon | `creature:34` | `outfit:34` | sim | verificada | sim |  |
 | Dragon Lord | `creature:39` | `outfit:39` | sim | verificada | sim |  |
 | Giant Spider | `creature:38` | `outfit:38` | sim | verificada | sim |  |
@@ -37,7 +37,7 @@ Origem das listas: `tools/sprite-map.json` (grupos outfits, monsters, items, ui)
 | `creature.carrion_worm` | carrion worm | sim | verificada | `creature:251 → outfit:192` | sim |  |
 | `creature.cave_rat` | cave rat | sim | verificada | `creature:56 → outfit:56` | sim |  |
 | `creature.cyclops` | cyclops | sim | verificada | `creature:22 → outfit:22` | sim |  |
-| `creature.cyclops_drone` | cyclops drone | sim | verificada | `creature:391 → outfit:280` | não | visual: Sem visual escolhido. O M0 desenhou 'cyclops_brute' para esta hunt; usar esse sprite depende da sua decisão. |
+| `creature.cyclops_drone` | cyclops drone | sim | verificada | `creature:391 → outfit:280` | sim |  |
 | `creature.demon` | demon | sim | verificada | `creature:35 → outfit:35` | sim |  |
 | `creature.dragon` | dragon | sim | verificada | `creature:34 → outfit:34` | sim |  |
 | `creature.dragon_hatchling` | dragon hatchling | sim | verificada | `creature:385 → outfit:271` | sim |  |
@@ -46,15 +46,16 @@ Origem das listas: `tools/sprite-map.json` (grupos outfits, monsters, items, ui)
 | `creature.giant_spider` | giant spider | sim | verificada | `creature:38 → outfit:38` | sim |  |
 | `creature.poison_spider` | poison spider | sim | verificada | `creature:36 → outfit:36` | sim |  |
 | `creature.rat` | rat | sim | verificada | `creature:21 → outfit:21` | sim |  |
-| `creature.rotworm` | rotworm | sim | verificada | `creature:26 → outfit:26` | não | visual: Sem visual escolhido. O M0 desenhou 'worm' para esta hunt; usar esse sprite depende da sua decisão. |
+| `creature.rotworm` | rotworm | sim | verificada | `creature:26 → outfit:26` | sim |  |
 
-## Bosses (6)
+## Bosses (7)
 
 | assetKey | nome procurado | identificada | associada | fonte | utilizável no jogo | motivo |
 |---|---|---|---|---|---|---|
 | `boss.archdemon` | archdemon | não | ausente na fonte | `-` | sim | no source record with this name (M0 name, not a source name) |
 | `boss.cyclops_chief` | cyclops chief | não | ausente na fonte | `-` | sim | no source record with this name (M0 name, not a source name) |
-| `boss.dragons` | - | n/a | n/a | `-` | não | original or UI asset; no source record expected; visual: O M0 não tem boss próprio para a hunt de dragões (dragon_lord é criatura comum). Depende da sua escolha. |
+| `boss.dragons` | - | n/a | removida | `-` | não | retired; replacedBy=boss.elder_wyrm |
+| `boss.elder_wyrm` | elder wyrm | sim | candidata | `creature:963` | sim | unique name match, not pinned in asset-keys.json yet |
 | `boss.rat_king` | rat king | não | ausente na fonte | `-` | sim | no source record with this name (M0 name, not a source name) |
 | `boss.spider_queen` | spider queen | não | ausente na fonte | `-` | sim | no source record with this name (M0 name, not a source name) |
 | `boss.worm_mother` | worm mother | não | ausente na fonte | `-` | sim | no source record with this name (M0 name, not a source name) |
@@ -170,15 +171,15 @@ Origem das listas: `tools/sprite-map.json` (grupos outfits, monsters, items, ui)
 
 ## Pendências, por dependência
 
-- **Sua escolha visual (decisão de bosses e vocações)** (12): `boss.archdemon`, `boss.cyclops_chief`, `boss.dragons`, `boss.rat_king`, `boss.spider_queen`, `boss.worm_mother`, `creature.cyclops_drone`, `creature.rotworm`, `outfit.druid`, `outfit.knight`, `outfit.paladin`, `outfit.sorcerer`
 - **Nome do M0 sem registro na fonte (fica como asset original; associação só com nome novo)** (35): `boss.archdemon`, `boss.cyclops_chief`, `boss.rat_king`, `boss.spider_queen`, `boss.worm_mother`, `creature.fire_imp`, `item.bone_amulet`, `item.copper_ring`, `item.crested_helmet`, `item.crystal_plate`, `item.crystal_shield`, `item.dark_blade`, `item.dragon_scale`, `item.elven_bow`, `item.emerald_ring`, `item.flame_amulet`, `item.gem_ring`, `item.knight_helmet`, `item.leaf_shield`, `item.leather_cap`, `item.mage_legs`, `item.moon_ring`, `item.rod_frost`, `item.rod_moss`, `item.rod_thorn`, `item.round_shield`, `item.royal_trident`, `item.sky_amulet`, `item.swift_boots`, `item.target_shield`, `item.wand_flame`, `item.wand_inferno`, `item.wand_spark`, `item.wizard_hat`, `item.worm_bait`
 - **Regra de gameplay sem fonte aprovada (colisão, projéteis, velocidade, empilhamento, interação = desconhecido)** (98): todas as 98 entradas de jogo
 - **Escolher o id na fonte (mesmo nome em vários registros)** (2): `item.cheese (object:3607, object:31988)`, `item.ham (object:3582, object:31980)`
 
 ## Totais
 
-- entradas: 112
-- identificadas na fonte: 56
+- entradas: 113
+- identificadas na fonte: 57
 - associação verificada: 54
-- utilizáveis no jogo (renderização validada): 109
-- visual pendente: 3
+- utilizáveis no jogo (renderização validada): 112
+- visual pendente: 0
+- chaves aposentadas: 1

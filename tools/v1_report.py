@@ -11,7 +11,7 @@ from pathlib import Path
 YES, NO = "sim", "não"
 ASSOC = {"verified": "verificada", "ambiguous": "ambígua", "absent": "ausente na fonte", "missing-link": "sem vínculo",
          "drift": "DRIFT", "not-required": "não exigida", "n/a": "n/a", "candidate": "candidata", "removed": "removida"}
-VIS = {"render-validated": "renderização validada", "available": "visual disponível", "pending": "pendente"}
+VIS = {"retired": "aposentada", "render-validated": "renderização validada", "available": "visual disponível", "pending": "pendente"}
 CHECK10 = ["rat", "cave_rat", "rotworm", "carrion_worm", "cyclops", "cyclops_drone", "dragon", "dragon_lord", "giant_spider", "demon"]
 
 
@@ -64,17 +64,17 @@ def main(argv=None):
     dep = defaultdict(list)
     for e in E:
         k = e["assetKey"]
-        if e["visualStatus"] == "pending":
-            dep["Sua escolha visual (decisão de bosses e vocações)"].append(k)
-        if e["kind"] in ("boss", "outfit") and e["visualStatus"] != "pending":
-            dep["Sua escolha visual (decisão de bosses e vocações)"].append(k)
+        if e["association"] == "removed":
+            continue
+        if e.get("visualStatus") == "pending":
+            dep["Arte ou escolha visual"].append(k)
         if e["association"] == "ambiguous":
             dep["Escolher o id na fonte (mesmo nome em vários registros)"].append(f"{k} ({', '.join(e['candidates'])})")
         if e["association"] == "absent":
             dep["Nome do M0 sem registro na fonte (fica como asset original; associação só com nome novo)"].append(k)
         if e["association"] in ("missing-link", "drift"):
             dep["Fonte"].append(f"{k}: {e.get('reason')}")
-        if e["kind"] != "ui":
+        if e["kind"] != "ui" and e["association"] != "removed":
             dep["Regra de gameplay sem fonte aprovada (colisão, projéteis, velocidade, empilhamento, interação = desconhecido)"].append(k)
     L += ["", "## Pendências, por dependência", ""]
     for d, ks in dep.items():
@@ -86,7 +86,8 @@ def main(argv=None):
           f"- identificadas na fonte: {sum(1 for e in E if e['identified'] is True)}",
           f"- associação verificada: {sum(1 for e in E if e['association'] == 'verified')}",
           f"- utilizáveis no jogo (renderização validada): {sum(1 for e in E if e['usableInGame'])}",
-          f"- visual pendente: {sum(1 for e in E if e['visualStatus'] == 'pending')}", ""]
+          f"- visual pendente: {sum(1 for e in E if e.get('visualStatus') == 'pending')}",
+          f"- chaves aposentadas: {sum(1 for e in E if e['association'] == 'removed')}", ""]
     a.out.write_text("\n".join(L), encoding="utf-8")
     print(f"wrote {a.out} ({tot} entries)")
 

@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "ecf269bcb23a07dd",
+  "catalogVersion": "4b067405a93f6134",
   "entries": [
     {
       "appearance": null,
@@ -42,7 +42,7 @@
     {
       "appearance": null,
       "assetKey": "boss.dragons",
-      "association": "n/a",
+      "association": "removed",
       "candidates": [],
       "identified": "n/a",
       "kind": "boss",
@@ -51,12 +51,31 @@
       "m0Origin": [
         "hunt 'dragons' do M0 sem boss próprio"
       ],
-      "reason": "original or UI asset; no source record expected",
+      "reason": "retired; replacedBy=boss.elder_wyrm",
       "source": null,
       "sourceName": null,
       "usableInGame": false,
-      "visualPendingReason": "O M0 não tem boss próprio para a hunt de dragões (dragon_lord é criatura comum). Depende da sua escolha.",
-      "visualStatus": "pending"
+      "visualStatus": "retired"
+    },
+    {
+      "appearance": null,
+      "assetKey": "boss.elder_wyrm",
+      "association": "candidate",
+      "candidates": [
+        "creature:963"
+      ],
+      "identified": true,
+      "kind": "boss",
+      "m0Category": null,
+      "m0Id": null,
+      "m0Origin": [
+        "decisão de 2026-12-08 (conjunto A): boss da hunt 'dragons' do M0, sprite DawnLike Reptile (3,1)"
+      ],
+      "reason": "unique name match, not pinned in asset-keys.json yet",
+      "source": null,
+      "sourceName": "elder wyrm",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
     },
     {
       "appearance": null,
@@ -191,9 +210,8 @@
       ],
       "source": "creature:391",
       "sourceName": "cyclops drone",
-      "usableInGame": false,
-      "visualPendingReason": "Sem visual escolhido. O M0 desenhou 'cyclops_brute' para esta hunt; usar esse sprite depende da sua decisão.",
-      "visualStatus": "pending"
+      "usableInGame": true,
+      "visualStatus": "render-validated"
     },
     {
       "appearance": "outfit:35",
@@ -370,9 +388,8 @@
       ],
       "source": "creature:26",
       "sourceName": "rotworm",
-      "usableInGame": false,
-      "visualPendingReason": "Sem visual escolhido. O M0 desenhou 'worm' para esta hunt; usar esse sprite depende da sua decisão.",
-      "visualStatus": "pending"
+      "usableInGame": true,
+      "visualStatus": "render-validated"
     },
     {
       "appearance": "object:3274",
