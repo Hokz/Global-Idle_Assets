@@ -445,13 +445,7 @@ def build_search_index(appearances, creatures, keys):
     for r in creatures:
         if r["name"]:
             by_name[norm(r["name"])].append(r["sourceKey"])
-    by_asset_key = {}
-    for k in keys:
-        by_asset_key[k["assetKey"]] = k.get("source")
-    return {
-        "byName": {k: sorted(v, key=sort_source_key) for k, v in sorted(by_name.items())},
-        "byAssetKey": dict(sorted(by_asset_key.items())),
-    }
+    return {"byName": {k: sorted(v, key=sort_source_key) for k, v in sorted(by_name.items())}}
 
 
 def sort_source_key(k: str):
@@ -593,6 +587,9 @@ def _build(src: Source, out: Path, keys_path, game_assets_path, previous_manifes
     write(out, "sheets.json", dump(sheets), files)
     write(out, "creatures.json", dump(creatures), files)
     write(out, "search-index.json", dump(build_search_index(appearances, creatures, keys)), files)
+    # assetKey -> source comes from the ledger, not from the source: kept apart so
+    # that catalogVersion depends on the source alone
+    write(out, "asset-key-index.json", dump({k["assetKey"]: k.get("source") for k in sorted(keys, key=lambda k: k["assetKey"])}), files)
     write(out, "source-files.json", dump(inv), files)
     write(out, "variants.json", dump_pretty({"creatureNamesWithMultipleRecords": dict(sorted(same_name.items()))}), files)
     write(out, "orphan-sheet-files.json", dump(orphan_sheet_files), files)
@@ -608,7 +605,8 @@ def _build(src: Source, out: Path, keys_path, game_assets_path, previous_manifes
     # catalogVersion covers the semantic catalog only (not the file inventory or
     # legacy outputs), so the same assets/ tree gives the same version whatever
     # package it came in.
-    semantic = {k: v for k, v in files.items() if not k.startswith("legacy/") and k not in ("source-files.json",)}
+    semantic = {k: v for k, v in files.items()
+                if not k.startswith("legacy/") and k not in ("source-files.json", "asset-key-index.json")}
     content_hash = hashlib.sha256("".join(f"{k}\0{v['sha256']}\n" for k, v in sorted(semantic.items())).encode()).hexdigest()
     manifest = {
         "schema": SCHEMA_ID,

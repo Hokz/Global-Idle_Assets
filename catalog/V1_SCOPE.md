@@ -1,6 +1,6 @@
 # Recorte da V1
 
-Gerado por `tools/v1_report.py` a partir de `catalog/v1-scope.json` (catálogo `4b067405a93f6134`, assets/ `54b66d5c47427a63…`). Não edite à mão.
+Gerado por `tools/v1_report.py` a partir de `catalog/v1-scope.json` (catálogo `08a10535e8e5daf6`, assets/ `54b66d5c47427a63…`). Não edite à mão.
 
 Três respostas separadas por entrada: **identificada** (a fonte tem um registro com esse nome ou o id fixado existe), **associada** (chave fixada a um `classe:id` verificado) e **utilizável no jogo** (visual licenciado/original desenhado pelo teste do navegador no `index.html`).
 

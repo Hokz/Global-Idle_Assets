@@ -31,7 +31,8 @@ Source identity is the pair *class + id*. `appearanceId` alone is not unique (an
 - `appearances/{object,outfit,effect,missile}.json`: one record per appearance, sorted by id. Unnamed records are kept (`name: null`).
 - `creatures.json`: creature (staticdata field 1) and boss (field 4) records with the outfit link and its association state.
 - `sheets.json`: every sprite sheet range from `catalog-content.json`, with presence and sha256 of the file.
-- `search-index.json`: normalised name → every matching `class:id` (ambiguity is never collapsed) and assetKey → source.
+- `search-index.json`: normalised name → every matching `class:id` (ambiguity is never collapsed).
+- `asset-key-index.json`: assetKey → source, copied from the ledger (not part of `catalogVersion`, which depends on the source alone).
 - `variants.json`: creature names shared by several records (Butterfly, Horse, Nomad).
 - `orphan-sheet-files.json`, `source-files.json`, `legacy/*` (the 2026-10-03 output names).
 

@@ -1,6 +1,6 @@
 # Catalog v2 validation — 2026-12-08
 
-Generator `gi-build-catalog` 2.0.0, schema 2. `catalogVersion` **ecf269bcb23a07dd**.
+Generator `gi-build-catalog` 2.0.0, schema 2. `catalogVersion` **08a10535e8e5daf6**.
 
 ## Inputs processed
 
