@@ -10,7 +10,7 @@ After the repository is private:
 
 1. extract the approved source package outside the production repository;
 2. place raw binary reference material under `raw/` using Git LFS;
-3. run `python tools/build_catalog.py <extracted-root>`;
+3. run `python tools/build_catalog.py <folder|.zip|.rar>` (see README for the full command), then `python tools/validate_catalog.py <same source>`;
 4. validate hashes/counts and exclude local Character data from semantic cataloging;
 5. extend semantic indexes from verified source manifests only;
 6. record gaps/candidates explicitly instead of guessing gameplay roles;

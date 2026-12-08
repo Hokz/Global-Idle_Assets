@@ -10,3 +10,7 @@ _extract/
 # OS/editor
 .DS_Store
 Thumbs.db
+
+# Generated full catalog: detailed client metadata, not committed while this repo is public
+indexes/generated/
+__pycache__/

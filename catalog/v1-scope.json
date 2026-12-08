@@ -1,0 +1,2103 @@
+{
+  "catalogVersion": "ecf269bcb23a07dd",
+  "entries": [
+    {
+      "appearance": null,
+      "assetKey": "boss.archdemon",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "boss",
+      "m0Category": null,
+      "m0Id": "archdemon",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.archdemon",
+        "idle-v1@0b94c12 tests/sprites.test.mjs hunts.demons"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "archdemon",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "boss.cyclops_chief",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "boss",
+      "m0Category": null,
+      "m0Id": "cyclops_chief",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.cyclops_chief",
+        "idle-v1@0b94c12 tests/sprites.test.mjs hunts.cyclops"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "cyclops chief",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "boss.dragons",
+      "association": "n/a",
+      "candidates": [],
+      "identified": "n/a",
+      "kind": "boss",
+      "m0Category": null,
+      "m0Id": null,
+      "m0Origin": [
+        "hunt 'dragons' do M0 sem boss próprio"
+      ],
+      "reason": "original or UI asset; no source record expected",
+      "source": null,
+      "sourceName": null,
+      "usableInGame": false,
+      "visualPendingReason": "O M0 não tem boss próprio para a hunt de dragões (dragon_lord é criatura comum). Depende da sua escolha.",
+      "visualStatus": "pending"
+    },
+    {
+      "appearance": null,
+      "assetKey": "boss.rat_king",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "boss",
+      "m0Category": null,
+      "m0Id": "rat_king",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.rat_king",
+        "idle-v1@0b94c12 tests/sprites.test.mjs hunts.rats"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "rat king",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "boss.spider_queen",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "boss",
+      "m0Category": null,
+      "m0Id": "spider_queen",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.spider_queen",
+        "idle-v1@0b94c12 tests/sprites.test.mjs hunts.spiders"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "spider queen",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "boss.worm_mother",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "boss",
+      "m0Category": null,
+      "m0Id": "worm_mother",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.worm_mother",
+        "idle-v1@0b94c12 tests/sprites.test.mjs hunts.worms"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "worm mother",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "outfit:192",
+      "assetKey": "creature.carrion_worm",
+      "association": "verified",
+      "candidates": [
+        "creature:251"
+      ],
+      "identified": true,
+      "kind": "creature",
+      "m0Category": null,
+      "m0Id": "carrion_worm",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.carrion_worm",
+        "idle-v1@0b94c12 tests/sprites.test.mjs hunts.worms"
+      ],
+      "source": "creature:251",
+      "sourceName": "carrion worm",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "outfit:56",
+      "assetKey": "creature.cave_rat",
+      "association": "verified",
+      "candidates": [
+        "creature:56"
+      ],
+      "identified": true,
+      "kind": "creature",
+      "m0Category": null,
+      "m0Id": "cave_rat",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.cave_rat",
+        "idle-v1@0b94c12 tests/sprites.test.mjs hunts.rats"
+      ],
+      "source": "creature:56",
+      "sourceName": "cave rat",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "outfit:22",
+      "assetKey": "creature.cyclops",
+      "association": "verified",
+      "candidates": [
+        "creature:22"
+      ],
+      "identified": true,
+      "kind": "creature",
+      "m0Category": null,
+      "m0Id": "cyclops",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.cyclops",
+        "idle-v1@0b94c12 tests/sprites.test.mjs hunts.cyclops"
+      ],
+      "source": "creature:22",
+      "sourceName": "cyclops",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "outfit:280",
+      "assetKey": "creature.cyclops_drone",
+      "association": "verified",
+      "candidates": [
+        "creature:391"
+      ],
+      "identified": true,
+      "kind": "creature",
+      "m0Category": null,
+      "m0Id": null,
+      "m0Origin": [
+        "lista de criaturas do pedido de 2026-12-08 (não está no M0)"
+      ],
+      "source": "creature:391",
+      "sourceName": "cyclops drone",
+      "usableInGame": false,
+      "visualPendingReason": "Sem visual escolhido. O M0 desenhou 'cyclops_brute' para esta hunt; usar esse sprite depende da sua decisão.",
+      "visualStatus": "pending"
+    },
+    {
+      "appearance": "outfit:35",
+      "assetKey": "creature.demon",
+      "association": "verified",
+      "candidates": [
+        "creature:35"
+      ],
+      "identified": true,
+      "kind": "creature",
+      "m0Category": null,
+      "m0Id": "demon",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.demon",
+        "idle-v1@0b94c12 tests/sprites.test.mjs hunts.demons"
+      ],
+      "source": "creature:35",
+      "sourceName": "demon",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "outfit:34",
+      "assetKey": "creature.dragon",
+      "association": "verified",
+      "candidates": [
+        "creature:34"
+      ],
+      "identified": true,
+      "kind": "creature",
+      "m0Category": null,
+      "m0Id": "dragon",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.dragon",
+        "idle-v1@0b94c12 tests/sprites.test.mjs hunts.dragons"
+      ],
+      "source": "creature:34",
+      "sourceName": "dragon",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "outfit:271",
+      "assetKey": "creature.dragon_hatchling",
+      "association": "verified",
+      "candidates": [
+        "creature:385"
+      ],
+      "identified": true,
+      "kind": "creature",
+      "m0Category": null,
+      "m0Id": "dragon_hatchling",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.dragon_hatchling",
+        "idle-v1@0b94c12 tests/sprites.test.mjs hunts.dragons"
+      ],
+      "source": "creature:385",
+      "sourceName": "dragon hatchling",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "outfit:39",
+      "assetKey": "creature.dragon_lord",
+      "association": "verified",
+      "candidates": [
+        "creature:39"
+      ],
+      "identified": true,
+      "kind": "creature",
+      "m0Category": null,
+      "m0Id": "dragon_lord",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.dragon_lord",
+        "idle-v1@0b94c12 tests/sprites.test.mjs hunts.dragons"
+      ],
+      "source": "creature:39",
+      "sourceName": "dragon lord",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "creature.fire_imp",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "creature",
+      "m0Category": null,
+      "m0Id": "fire_imp",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.fire_imp",
+        "idle-v1@0b94c12 tests/sprites.test.mjs hunts.demons"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "fire imp",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "outfit:38",
+      "assetKey": "creature.giant_spider",
+      "association": "verified",
+      "candidates": [
+        "creature:38"
+      ],
+      "identified": true,
+      "kind": "creature",
+      "m0Category": null,
+      "m0Id": "giant_spider",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.giant_spider",
+        "idle-v1@0b94c12 tests/sprites.test.mjs hunts.spiders"
+      ],
+      "source": "creature:38",
+      "sourceName": "giant spider",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "outfit:36",
+      "assetKey": "creature.poison_spider",
+      "association": "verified",
+      "candidates": [
+        "creature:36"
+      ],
+      "identified": true,
+      "kind": "creature",
+      "m0Category": null,
+      "m0Id": "poison_spider",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.poison_spider",
+        "idle-v1@0b94c12 tests/sprites.test.mjs hunts.spiders"
+      ],
+      "source": "creature:36",
+      "sourceName": "poison spider",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "outfit:21",
+      "assetKey": "creature.rat",
+      "association": "verified",
+      "candidates": [
+        "creature:21"
+      ],
+      "identified": true,
+      "kind": "creature",
+      "m0Category": null,
+      "m0Id": "rat",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.monsters.rat",
+        "idle-v1@0b94c12 tests/sprites.test.mjs hunts.rats"
+      ],
+      "source": "creature:21",
+      "sourceName": "rat",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "outfit:26",
+      "assetKey": "creature.rotworm",
+      "association": "verified",
+      "candidates": [
+        "creature:26"
+      ],
+      "identified": true,
+      "kind": "creature",
+      "m0Category": null,
+      "m0Id": null,
+      "m0Origin": [
+        "lista de criaturas do pedido de 2026-12-08 (não está no M0)"
+      ],
+      "source": "creature:26",
+      "sourceName": "rotworm",
+      "usableInGame": false,
+      "visualPendingReason": "Sem visual escolhido. O M0 desenhou 'worm' para esta hunt; usar esse sprite depende da sua decisão.",
+      "visualStatus": "pending"
+    },
+    {
+      "appearance": "object:3274",
+      "assetKey": "item.axe",
+      "association": "verified",
+      "candidates": [
+        "object:3274"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "axe",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.axe"
+      ],
+      "source": "object:3274",
+      "sourceName": "axe",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3266",
+      "assetKey": "item.battle_axe",
+      "association": "verified",
+      "candidates": [
+        "object:3266"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "battle_axe",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.battle_axe"
+      ],
+      "source": "object:3266",
+      "sourceName": "battle axe",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3567",
+      "assetKey": "item.blue_robe",
+      "association": "verified",
+      "candidates": [
+        "object:3567"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "blue_robe",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.blue_robe"
+      ],
+      "source": "object:3567",
+      "sourceName": "blue robe",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.bone_amulet",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "bone_amulet",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.bone_amulet"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "bone amulet",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3350",
+      "assetKey": "item.bow",
+      "association": "verified",
+      "candidates": [
+        "object:3350"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "bow",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.bow"
+      ],
+      "source": "object:3350",
+      "sourceName": "bow",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3411",
+      "assetKey": "item.brass_shield",
+      "association": "verified",
+      "candidates": [
+        "object:3411"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "brass_shield",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.brass_shield"
+      ],
+      "source": "object:3411",
+      "sourceName": "brass shield",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3358",
+      "assetKey": "item.chain_armor",
+      "association": "verified",
+      "candidates": [
+        "object:3358"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "chain_armor",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.chain_armor"
+      ],
+      "source": "object:3358",
+      "sourceName": "chain armor",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3558",
+      "assetKey": "item.chain_legs",
+      "association": "verified",
+      "candidates": [
+        "object:3558"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "chain_legs",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.chain_legs"
+      ],
+      "source": "object:3558",
+      "sourceName": "chain legs",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.cheese",
+      "association": "ambiguous",
+      "candidates": [
+        "object:3607",
+        "object:31988"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "loot",
+      "m0Id": "cheese",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.cheese"
+      ],
+      "reason": "2 source records share this name; pin one by id",
+      "source": null,
+      "sourceName": "cheese",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.copper_ring",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "copper_ring",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.copper_ring"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "copper ring",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.crested_helmet",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "crested_helmet",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.crested_helmet"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "crested helmet",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3349",
+      "assetKey": "item.crossbow",
+      "association": "verified",
+      "candidates": [
+        "object:3349"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "crossbow",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.crossbow"
+      ],
+      "source": "object:3349",
+      "sourceName": "crossbow",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.crystal_plate",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "crystal_plate",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.crystal_plate"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "crystal plate",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.crystal_shield",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "crystal_shield",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.crystal_shield"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "crystal shield",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3267",
+      "assetKey": "item.dagger",
+      "association": "verified",
+      "candidates": [
+        "object:3267"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "dagger",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.dagger"
+      ],
+      "source": "object:3267",
+      "sourceName": "dagger",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.dark_blade",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "dark_blade",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.dark_blade"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "dark blade",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:5954",
+      "assetKey": "item.demon_horn",
+      "association": "verified",
+      "candidates": [
+        "object:5954"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "loot",
+      "m0Id": "demon_horn",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.demon_horn"
+      ],
+      "source": "object:5954",
+      "sourceName": "demon horn",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.dragon_scale",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "item",
+      "m0Category": "loot",
+      "m0Id": "dragon_scale",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.dragon_scale"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "dragon scale",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.elven_bow",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "elven_bow",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.elven_bow"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "elven bow",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.emerald_ring",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "emerald_ring",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.emerald_ring"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "emerald ring",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.flame_amulet",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "flame_amulet",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.flame_amulet"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "flame amulet",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.gem_ring",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "gem_ring",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.gem_ring"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "gem ring",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3281",
+      "assetKey": "item.giant_sword",
+      "association": "verified",
+      "candidates": [
+        "object:3281"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "giant_sword",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.giant_sword"
+      ],
+      "source": "object:3281",
+      "sourceName": "giant sword",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3031",
+      "assetKey": "item.gold_coin",
+      "association": "verified",
+      "candidates": [
+        "object:3031"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "loot",
+      "m0Id": "gold_coin",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.gold_coin"
+      ],
+      "source": "object:3031",
+      "sourceName": "gold coin",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:239",
+      "assetKey": "item.great_health_potion",
+      "association": "verified",
+      "candidates": [
+        "object:239"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "potion",
+      "m0Id": "great_health_potion",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.great_health_potion"
+      ],
+      "source": "object:239",
+      "sourceName": "great health potion",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:238",
+      "assetKey": "item.great_mana_potion",
+      "association": "verified",
+      "candidates": [
+        "object:238"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "potion",
+      "m0Id": "great_mana_potion",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.great_mana_potion"
+      ],
+      "source": "object:238",
+      "sourceName": "great mana potion",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.ham",
+      "association": "ambiguous",
+      "candidates": [
+        "object:3582",
+        "object:31980"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "loot",
+      "m0Id": "ham",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.ham"
+      ],
+      "reason": "2 source records share this name; pin one by id",
+      "source": null,
+      "sourceName": "ham",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:266",
+      "assetKey": "item.health_potion",
+      "association": "verified",
+      "candidates": [
+        "object:266"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "potion",
+      "m0Id": "health_potion",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.health_potion"
+      ],
+      "source": "object:266",
+      "sourceName": "health potion",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3353",
+      "assetKey": "item.iron_helmet",
+      "association": "verified",
+      "candidates": [
+        "object:3353"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "iron_helmet",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.iron_helmet"
+      ],
+      "source": "object:3353",
+      "sourceName": "iron helmet",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3370",
+      "assetKey": "item.knight_armor",
+      "association": "verified",
+      "candidates": [
+        "object:3370"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "knight_armor",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.knight_armor"
+      ],
+      "source": "object:3370",
+      "sourceName": "knight armor",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.knight_helmet",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "knight_helmet",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.knight_helmet"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "knight helmet",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.leaf_shield",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "leaf_shield",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.leaf_shield"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "leaf shield",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3361",
+      "assetKey": "item.leather_armor",
+      "association": "verified",
+      "candidates": [
+        "object:3361"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "leather_armor",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.leather_armor"
+      ],
+      "source": "object:3361",
+      "sourceName": "leather armor",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3552",
+      "assetKey": "item.leather_boots",
+      "association": "verified",
+      "candidates": [
+        "object:3552"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "leather_boots",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.leather_boots"
+      ],
+      "source": "object:3552",
+      "sourceName": "leather boots",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.leather_cap",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "leather_cap",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.leather_cap"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "leather cap",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3559",
+      "assetKey": "item.leather_legs",
+      "association": "verified",
+      "candidates": [
+        "object:3559"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "leather_legs",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.leather_legs"
+      ],
+      "source": "object:3559",
+      "sourceName": "leather legs",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3285",
+      "assetKey": "item.longsword",
+      "association": "verified",
+      "candidates": [
+        "object:3285"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "longsword",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.longsword"
+      ],
+      "source": "object:3285",
+      "sourceName": "longsword",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3286",
+      "assetKey": "item.mace",
+      "association": "verified",
+      "candidates": [
+        "object:3286"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "mace",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.mace"
+      ],
+      "source": "object:3286",
+      "sourceName": "mace",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.mage_legs",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "mage_legs",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.mage_legs"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "mage legs",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:268",
+      "assetKey": "item.mana_potion",
+      "association": "verified",
+      "candidates": [
+        "object:268"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "potion",
+      "m0Id": "mana_potion",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.mana_potion"
+      ],
+      "source": "object:268",
+      "sourceName": "mana potion",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3577",
+      "assetKey": "item.meat",
+      "association": "verified",
+      "candidates": [
+        "object:3577"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "loot",
+      "m0Id": "meat",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.meat"
+      ],
+      "source": "object:3577",
+      "sourceName": "meat",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.moon_ring",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "moon_ring",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.moon_ring"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "moon ring",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3282",
+      "assetKey": "item.morning_star",
+      "association": "verified",
+      "candidates": [
+        "object:3282"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "morning_star",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.morning_star"
+      ],
+      "source": "object:3282",
+      "sourceName": "morning star",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3357",
+      "assetKey": "item.plate_armor",
+      "association": "verified",
+      "candidates": [
+        "object:3357"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "plate_armor",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.plate_armor"
+      ],
+      "source": "object:3357",
+      "sourceName": "plate armor",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3557",
+      "assetKey": "item.plate_legs",
+      "association": "verified",
+      "candidates": [
+        "object:3557"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "plate_legs",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.plate_legs"
+      ],
+      "source": "object:3557",
+      "sourceName": "plate legs",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3035",
+      "assetKey": "item.platinum_coin",
+      "association": "verified",
+      "candidates": [
+        "object:3035"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "loot",
+      "m0Id": "platinum_coin",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.platinum_coin"
+      ],
+      "source": "object:3035",
+      "sourceName": "platinum coin",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3566",
+      "assetKey": "item.red_robe",
+      "association": "verified",
+      "candidates": [
+        "object:3566"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "red_robe",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.red_robe"
+      ],
+      "source": "object:3566",
+      "sourceName": "red robe",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.rod_frost",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "rod_frost",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.rod_frost"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "rod frost",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.rod_moss",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "rod_moss",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.rod_moss"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "rod moss",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.rod_thorn",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "rod_thorn",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.rod_thorn"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "rod thorn",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.round_shield",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "round_shield",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.round_shield"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "round shield",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.royal_trident",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "royal_trident",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.royal_trident"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "royal trident",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3294",
+      "assetKey": "item.short_sword",
+      "association": "verified",
+      "candidates": [
+        "object:3294"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "short_sword",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.short_sword"
+      ],
+      "source": "object:3294",
+      "sourceName": "short sword",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.sky_amulet",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "sky_amulet",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.sky_amulet"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "sky amulet",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3028",
+      "assetKey": "item.small_diamond",
+      "association": "verified",
+      "candidates": [
+        "object:3028"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "loot",
+      "m0Id": "small_diamond",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.small_diamond"
+      ],
+      "source": "object:3028",
+      "sourceName": "small diamond",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3032",
+      "assetKey": "item.small_emerald",
+      "association": "verified",
+      "candidates": [
+        "object:3032"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "loot",
+      "m0Id": "small_emerald",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.small_emerald"
+      ],
+      "source": "object:3032",
+      "sourceName": "small emerald",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3030",
+      "assetKey": "item.small_ruby",
+      "association": "verified",
+      "candidates": [
+        "object:3030"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "loot",
+      "m0Id": "small_ruby",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.small_ruby"
+      ],
+      "source": "object:3030",
+      "sourceName": "small ruby",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3277",
+      "assetKey": "item.spear",
+      "association": "verified",
+      "candidates": [
+        "object:3277"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "spear",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.spear"
+      ],
+      "source": "object:3277",
+      "sourceName": "spear",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:5879",
+      "assetKey": "item.spider_silk",
+      "association": "verified",
+      "candidates": [
+        "object:5879"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "loot",
+      "m0Id": "spider_silk",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.spider_silk"
+      ],
+      "source": "object:5879",
+      "sourceName": "spider silk",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3554",
+      "assetKey": "item.steel_boots",
+      "association": "verified",
+      "candidates": [
+        "object:3554"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "steel_boots",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.steel_boots"
+      ],
+      "source": "object:3554",
+      "sourceName": "steel boots",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3351",
+      "assetKey": "item.steel_helmet",
+      "association": "verified",
+      "candidates": [
+        "object:3351"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "steel_helmet",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.steel_helmet"
+      ],
+      "source": "object:3351",
+      "sourceName": "steel helmet",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3409",
+      "assetKey": "item.steel_shield",
+      "association": "verified",
+      "candidates": [
+        "object:3409"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "steel_shield",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.steel_shield"
+      ],
+      "source": "object:3409",
+      "sourceName": "steel shield",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:236",
+      "assetKey": "item.strong_health_potion",
+      "association": "verified",
+      "candidates": [
+        "object:236"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "potion",
+      "m0Id": "strong_health_potion",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.strong_health_potion"
+      ],
+      "source": "object:236",
+      "sourceName": "strong health potion",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:237",
+      "assetKey": "item.strong_mana_potion",
+      "association": "verified",
+      "candidates": [
+        "object:237"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "potion",
+      "m0Id": "strong_mana_potion",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.strong_mana_potion"
+      ],
+      "source": "object:237",
+      "sourceName": "strong mana potion",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.swift_boots",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "swift_boots",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.swift_boots"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "swift boots",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3264",
+      "assetKey": "item.sword",
+      "association": "verified",
+      "candidates": [
+        "object:3264"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "sword",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.sword"
+      ],
+      "source": "object:3264",
+      "sourceName": "sword",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.target_shield",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "target_shield",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.target_shield"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "target shield",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.wand_flame",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "wand_flame",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.wand_flame"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "wand flame",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.wand_inferno",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "wand_inferno",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.wand_inferno"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "wand inferno",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.wand_spark",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "wand_spark",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.wand_spark"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "wand spark",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.wizard_hat",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "wizard_hat",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.wizard_hat"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "wizard hat",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": "object:3412",
+      "assetKey": "item.wooden_shield",
+      "association": "verified",
+      "candidates": [
+        "object:3412"
+      ],
+      "identified": true,
+      "kind": "item",
+      "m0Category": "equipment",
+      "m0Id": "wooden_shield",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.wooden_shield"
+      ],
+      "source": "object:3412",
+      "sourceName": "wooden shield",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "item.worm_bait",
+      "association": "absent",
+      "candidates": [],
+      "identified": false,
+      "kind": "item",
+      "m0Category": "loot",
+      "m0Id": "worm_bait",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.items.worm_bait"
+      ],
+      "reason": "no source record with this name (M0 name, not a source name)",
+      "source": null,
+      "sourceName": "worm bait",
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "object.boulder",
+      "association": "n/a",
+      "candidates": [],
+      "identified": "n/a",
+      "kind": "object",
+      "m0Category": null,
+      "m0Id": null,
+      "m0Origin": [
+        "adicionado para o teste do Map Editor (fora do M0)"
+      ],
+      "reason": "original or UI asset; no source record expected",
+      "source": null,
+      "sourceName": null,
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "outfit.druid",
+      "association": "not-required",
+      "candidates": [],
+      "identified": "n/a",
+      "kind": "outfit",
+      "m0Category": null,
+      "m0Id": "druid",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.outfits.druid"
+      ],
+      "reason": "Outfits da fonte não têm nome; associar vocação a um outfit seria palpite. Associação não exigida.",
+      "source": null,
+      "sourceName": null,
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "outfit.knight",
+      "association": "not-required",
+      "candidates": [],
+      "identified": "n/a",
+      "kind": "outfit",
+      "m0Category": null,
+      "m0Id": "knight",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.outfits.knight"
+      ],
+      "reason": "Outfits da fonte não têm nome; associar vocação a um outfit seria palpite. Associação não exigida.",
+      "source": null,
+      "sourceName": null,
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "outfit.paladin",
+      "association": "not-required",
+      "candidates": [],
+      "identified": "n/a",
+      "kind": "outfit",
+      "m0Category": null,
+      "m0Id": "paladin",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.outfits.paladin"
+      ],
+      "reason": "Outfits da fonte não têm nome; associar vocação a um outfit seria palpite. Associação não exigida.",
+      "source": null,
+      "sourceName": null,
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "outfit.sorcerer",
+      "association": "not-required",
+      "candidates": [],
+      "identified": "n/a",
+      "kind": "outfit",
+      "m0Category": null,
+      "m0Id": "sorcerer",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.outfits.sorcerer"
+      ],
+      "reason": "Outfits da fonte não têm nome; associar vocação a um outfit seria palpite. Associação não exigida.",
+      "source": null,
+      "sourceName": null,
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "tile.floor",
+      "association": "n/a",
+      "candidates": [],
+      "identified": "n/a",
+      "kind": "tile",
+      "m0Category": null,
+      "m0Id": null,
+      "m0Origin": [
+        "adicionado para o teste do Map Editor (fora do M0)"
+      ],
+      "reason": "original or UI asset; no source record expected",
+      "source": null,
+      "sourceName": null,
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "ui.icon_bag",
+      "association": "n/a",
+      "candidates": [],
+      "identified": "n/a",
+      "kind": "ui",
+      "m0Category": null,
+      "m0Id": "icon_bag",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.ui.icon_bag"
+      ],
+      "reason": "original or UI asset; no source record expected",
+      "source": null,
+      "sourceName": null,
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "ui.icon_cancel",
+      "association": "n/a",
+      "candidates": [],
+      "identified": "n/a",
+      "kind": "ui",
+      "m0Category": null,
+      "m0Id": "icon_cancel",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.ui.icon_cancel"
+      ],
+      "reason": "original or UI asset; no source record expected",
+      "source": null,
+      "sourceName": null,
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "ui.icon_config",
+      "association": "n/a",
+      "candidates": [],
+      "identified": "n/a",
+      "kind": "ui",
+      "m0Category": null,
+      "m0Id": "icon_config",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.ui.icon_config"
+      ],
+      "reason": "original or UI asset; no source record expected",
+      "source": null,
+      "sourceName": null,
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "ui.icon_death",
+      "association": "n/a",
+      "candidates": [],
+      "identified": "n/a",
+      "kind": "ui",
+      "m0Category": null,
+      "m0Id": "icon_death",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.ui.icon_death"
+      ],
+      "reason": "original or UI asset; no source record expected",
+      "source": null,
+      "sourceName": null,
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "ui.icon_hp",
+      "association": "n/a",
+      "candidates": [],
+      "identified": "n/a",
+      "kind": "ui",
+      "m0Category": null,
+      "m0Id": "icon_hp",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.ui.icon_hp"
+      ],
+      "reason": "original or UI asset; no source record expected",
+      "source": null,
+      "sourceName": null,
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "ui.icon_hunts",
+      "association": "n/a",
+      "candidates": [],
+      "identified": "n/a",
+      "kind": "ui",
+      "m0Category": null,
+      "m0Id": "icon_hunts",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.ui.icon_hunts"
+      ],
+      "reason": "original or UI asset; no source record expected",
+      "source": null,
+      "sourceName": null,
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "ui.icon_levelup",
+      "association": "n/a",
+      "candidates": [],
+      "identified": "n/a",
+      "kind": "ui",
+      "m0Category": null,
+      "m0Id": "icon_levelup",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.ui.icon_levelup"
+      ],
+      "reason": "original or UI asset; no source record expected",
+      "source": null,
+      "sourceName": null,
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "ui.icon_mana",
+      "association": "n/a",
+      "candidates": [],
+      "identified": "n/a",
+      "kind": "ui",
+      "m0Category": null,
+      "m0Id": "icon_mana",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.ui.icon_mana"
+      ],
+      "reason": "original or UI asset; no source record expected",
+      "source": null,
+      "sourceName": null,
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "ui.icon_offline",
+      "association": "n/a",
+      "candidates": [],
+      "identified": "n/a",
+      "kind": "ui",
+      "m0Category": null,
+      "m0Id": "icon_offline",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.ui.icon_offline"
+      ],
+      "reason": "original or UI asset; no source record expected",
+      "source": null,
+      "sourceName": null,
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "ui.icon_ok",
+      "association": "n/a",
+      "candidates": [],
+      "identified": "n/a",
+      "kind": "ui",
+      "m0Category": null,
+      "m0Id": "icon_ok",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.ui.icon_ok"
+      ],
+      "reason": "original or UI asset; no source record expected",
+      "source": null,
+      "sourceName": null,
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "ui.icon_shop",
+      "association": "n/a",
+      "candidates": [],
+      "identified": "n/a",
+      "kind": "ui",
+      "m0Category": null,
+      "m0Id": "icon_shop",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.ui.icon_shop"
+      ],
+      "reason": "original or UI asset; no source record expected",
+      "source": null,
+      "sourceName": null,
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "ui.icon_skills",
+      "association": "n/a",
+      "candidates": [],
+      "identified": "n/a",
+      "kind": "ui",
+      "m0Category": null,
+      "m0Id": "icon_skills",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.ui.icon_skills"
+      ],
+      "reason": "original or UI asset; no source record expected",
+      "source": null,
+      "sourceName": null,
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "ui.icon_stamina",
+      "association": "n/a",
+      "candidates": [],
+      "identified": "n/a",
+      "kind": "ui",
+      "m0Category": null,
+      "m0Id": "icon_stamina",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.ui.icon_stamina"
+      ],
+      "reason": "original or UI asset; no source record expected",
+      "source": null,
+      "sourceName": null,
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    },
+    {
+      "appearance": null,
+      "assetKey": "ui.slot_frame",
+      "association": "n/a",
+      "candidates": [],
+      "identified": "n/a",
+      "kind": "ui",
+      "m0Category": null,
+      "m0Id": "slot_frame",
+      "m0Origin": [
+        "idle-v1@0b94c12 tools/sprite-map.json groups.ui.slot_frame"
+      ],
+      "reason": "original or UI asset; no source record expected",
+      "source": null,
+      "sourceName": null,
+      "usableInGame": true,
+      "visualStatus": "render-validated"
+    }
+  ],
+  "schema": "gi.v1-scope",
+  "schemaVersion": 1,
+  "sourceAssetsTreeSha256": "54b66d5c47427a63ac238b8897c7f8518e70377aa04017e6e4c18c3f33447720"
+}

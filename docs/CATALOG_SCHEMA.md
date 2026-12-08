@@ -1,5 +1,7 @@
 # Catalog schema
 
+> Schema 2 (identities, files, states, reader rules): see [ASSET_CONTRACT.md](ASSET_CONTRACT.md).
+
 The catalog is a normalized lookup layer over private development-reference material.
 
 ## Core provenance chain
